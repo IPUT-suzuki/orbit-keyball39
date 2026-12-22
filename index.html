@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Orbit — Keyball39 Studio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="logo">
+          <svg width="34" height="34" viewBox="0 0 36 36">
+            <rect x="1" y="1" width="34" height="34" rx="10" fill="#4256df" />
+            <ellipse
+              cx="18"
+              cy="18"
+              rx="14"
+              ry="7"
+              transform="rotate(-42 18 18)"
+              stroke="white"
+              stroke-width="1.7"
+              fill="none"
+            />
+            <circle cx="18" cy="18" r="5" fill="white" /></svg
+          >Orbit <small>Keyball39 Studio</small>
+        </div>
+        <span class="grow"></span><span id="status"></span
+        ><button id="connect">接続</button
+        ><button class="primary" id="save">↑　書き込む</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="bar toolbar">
+        <nav id="nav"></nav>
+        <span class="grow"></span
+        ><button id="undo" title="元に戻す">↶ 戻す</button
+        ><button id="files">ファイル ▾</button>
+      </div>
+      <section id="view"></section>
+      <footer class="bar">
+        <span id="message" role="status"></span><span class="grow"></span
+        ><button id="usage"></button>
+      </footer>
+    </main>
+    <dialog id="dialog"></dialog>
+    <input id="file" type="file" accept=".json" hidden />
+    <script src="default.js"></script>
+    <script src="device.js"></script>
+    <script src="app.js"></script>
+    <script src="control.js"></script>
+  </body>
+</html>

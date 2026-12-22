@@ -1,0 +1,7 @@
+VIA_ENABLE = yes
+OLED_ENABLE = yes
+COMBO_ENABLE = yes
+RGBLIGHT_ENABLE = no
+LTO_ENABLE = yes
+
+DEBOUNCE_TYPE = sym_eager_pk
